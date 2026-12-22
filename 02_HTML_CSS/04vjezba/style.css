@@ -1,0 +1,56 @@
+body {
+    background-color: antiquewhite;
+}
+
+.desno {
+    float: left;
+}
+
+.clear {
+    clear: both;
+}
+
+#izbornik {
+    display: flex;
+    list-style-type: none;
+    gap: 35px;
+}
+
+#izbornik > li {
+    /* border: 5px dotted violet; */
+    padding: 25px;
+}
+
+#izbornik > li > a{
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    padding-bottom: 10px;
+}
+
+#izbornik > li > a:hover{
+    border-bottom: 4px solid orange;
+}
+
+/* AI CSS za primjer float */
+
+img {
+    width: 200px;
+    float: left;
+    margin-right: 15px;
+}
+
+/* AI primjer za flex */
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 30px;
+    width: 100px;
+    text-align: center;
+}
