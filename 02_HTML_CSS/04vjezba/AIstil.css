@@ -1,0 +1,59 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+}
+
+header {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: darkgreen;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.glavna {
+    grid-column: 1 / 4;
+    background-color: #d8e8d5;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.kartica {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
